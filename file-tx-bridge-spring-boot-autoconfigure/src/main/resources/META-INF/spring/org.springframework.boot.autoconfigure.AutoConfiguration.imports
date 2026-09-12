@@ -1,1 +1,1 @@
-com.example.filetxbridge.autoconfigure.FileTxBridgeAutoConfiguration
+io.github.rrobetti.filetxbridge.autoconfigure.FileTxBridgeAutoConfiguration

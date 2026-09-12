@@ -47,7 +47,7 @@ cd file-tx-bridge-atomikos && mvn package
 **Add it to your application:**
 ```xml
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge-atomikos</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
@@ -93,12 +93,12 @@ Atomikos automatically at startup, and unregisters it at shutdown. No code requi
 
 ```xml
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge-spring-boot-autoconfigure</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge-atomikos</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>

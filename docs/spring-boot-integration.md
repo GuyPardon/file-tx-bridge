@@ -25,7 +25,7 @@ cd file-tx-bridge-spring-boot-autoconfigure && mvn package
 **Add it to your Spring Boot 3.x application:**
 ```xml
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge-spring-boot-autoconfigure</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
@@ -87,7 +87,7 @@ Add FileTxBridge and the Atomikos JTA starter to your application's `pom.xml`:
 ```xml
 <!-- FileTxBridge -->
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
@@ -156,9 +156,9 @@ Register `FileResourceManager`, `FileXaResource`, and `RecoveryManager` as singl
 ```java
 package com.myapp.config;
 
-import com.example.filetxbridge.FileResourceManager;
-import com.example.filetxbridge.recovery.RecoveryManager;
-import com.example.filetxbridge.xa.FileXaResource;
+import io.github.rrobetti.filetxbridge.FileResourceManager;
+import io.github.rrobetti.filetxbridge.recovery.RecoveryManager;
+import io.github.rrobetti.filetxbridge.xa.FileXaResource;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -294,10 +294,10 @@ part of a JTA transaction that also updates the exported records and the batch r
 ```java
 package com.myapp.service;
 
-import com.example.filetxbridge.FileResourceManager;
-import com.example.filetxbridge.core.WriteMode;
-import com.example.filetxbridge.xa.FileXaResource;
-import com.example.filetxbridge.xa.FileXaSession;
+import io.github.rrobetti.filetxbridge.FileResourceManager;
+import io.github.rrobetti.filetxbridge.core.WriteMode;
+import io.github.rrobetti.filetxbridge.xa.FileXaResource;
+import io.github.rrobetti.filetxbridge.xa.FileXaSession;
 import jakarta.transaction.Transaction;
 import jakarta.transaction.TransactionManager;
 import org.springframework.stereotype.Service;
@@ -404,7 +404,7 @@ the JTA transaction manager is fully started before scanning:
 ```java
 package com.myapp.config;
 
-import com.example.filetxbridge.recovery.RecoveryManager;
+import io.github.rrobetti.filetxbridge.recovery.RecoveryManager;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.boot.context.event.ApplicationReadyEvent;

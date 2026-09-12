@@ -46,7 +46,7 @@ file never appeared" or "file exists, but the application still thinks the batch
 
 ```xml
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.rrobetti</groupId>
     <artifactId>file-tx-bridge</artifactId>
     <version>1.0.0-SNAPSHOT</version>
 </dependency>
@@ -57,11 +57,11 @@ The library declares `jakarta.transaction:jakarta.transaction-api` as `provided`
 ## Quick start
 
 ```java
-import com.example.filetxbridge.FileResourceManager;
-import com.example.filetxbridge.core.WriteMode;
-import com.example.filetxbridge.recovery.RecoveryManager;
-import com.example.filetxbridge.xa.FileXaResource;
-import com.example.filetxbridge.xa.FileXaSession;
+import io.github.rrobetti.filetxbridge.FileResourceManager;
+import io.github.rrobetti.filetxbridge.core.WriteMode;
+import io.github.rrobetti.filetxbridge.recovery.RecoveryManager;
+import io.github.rrobetti.filetxbridge.xa.FileXaResource;
+import io.github.rrobetti.filetxbridge.xa.FileXaSession;
 import javax.transaction.xa.Xid;
 import java.nio.file.Path;
 

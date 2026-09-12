@@ -1,1 +1,1 @@
-com.example.filetxbridge.atomikos.autoconfigure.FileTxBridgeAtomikosAutoConfiguration
+io.github.rrobetti.filetxbridge.atomikos.autoconfigure.FileTxBridgeAtomikosAutoConfiguration
